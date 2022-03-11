@@ -17,6 +17,7 @@
 
 **Branch naming**
 - `feature/name-of-feature`
+- `improvement/name-of-improvement`
 - `bug/name-of-bug`
 - `delight/name-of-delight`
 - `trigger/name-of-software`
