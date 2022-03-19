@@ -25,8 +25,8 @@
 **Localization**
 Make sure all visible text in settings and menu etc. uses i18n localization.
 
-**Need more triggers for:**
-- Jira
-- Any other requests?
+**Triggers**
+- Any requests for software triggers? Please post in [Discussions](https://github.com/paulMrG2/delightful/discussions)
 
 **Delights...** more delights required! More I tell you!
+- Please post your ideas or links to svg/vector images in [Discussions](https://github.com/paulMrG2/delightful/discussions)
