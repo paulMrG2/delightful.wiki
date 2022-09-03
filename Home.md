@@ -10,6 +10,7 @@
 
 ### Test it
 - Asana: Click the 'Mark complete' button or any of the complete task or subtask buttons
+- ClickUp: Complete a task or subtask, including board view.
 - Github: Mark a task as 'Done' (or add your own status name in the Delightful settings)
 - Jira: Mark an issue as 'Done' (or add your own status name in the Delightful settings)
 - Todoist: Mark a task as 'Done'
