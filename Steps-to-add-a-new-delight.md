@@ -1,5 +1,7 @@
-- Add to src/browser/js/allSettings.js
-- Add name and nameWithTrigger to assets/locales/[locale]/sites.json
-- Add trigger in src/content/js/trigger/<softwareName>.js
-- Add triggers in src/content/js/content.js
+- Add src/content/js/<delight>.js
+- Add to src/content/js/animation.js > doAnimation()
+- Add to assets/locales/<locale>/delights.json
+- If it's an SVG, add the SVG to assets/img/...
+- If it's an SVG, add to src/browser/js/background.js message response
+- Add to src/browser/js/allSettings.js > allDelightSettings
 - Add to CHANGELOG.md
