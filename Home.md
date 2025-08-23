@@ -32,7 +32,7 @@
 Make sure all visible text in settings and menu etc. uses i18n localization.
 
 **Triggers**
-- [Steps to add a trigger](https://github.com/paulMrG2/delightful/add-trigger)
+- [Steps to add a trigger](https://github.com/paulMrG2/delightful/wiki/Steps-to-add-a-new-trigger)
 - Any requests for software triggers? Please post in [Discussions](https://github.com/paulMrG2/delightful/discussions)
 
 **Delights...** more delights required! More I tell you!
