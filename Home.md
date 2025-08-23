@@ -36,5 +36,5 @@ Make sure all visible text in settings and menu etc. uses i18n localization.
 - Any requests for software triggers? Please post in [Discussions](https://github.com/paulMrG2/delightful/discussions)
 
 **Delights...** more delights required! More I tell you!
-- [Steps to add a delight](https://github.com/paulMrG2/delightful/add-delight)
+- [Steps to add a delight](https://github.com/paulMrG2/delightful/wiki/Steps-to-add-a-new-delight)
 - Please post your ideas or links to svg/vector images in [Discussions](https://github.com/paulMrG2/delightful/discussions)
