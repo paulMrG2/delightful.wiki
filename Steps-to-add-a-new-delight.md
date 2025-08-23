@@ -1,0 +1,5 @@
+- Add to src/browser/js/allSettings.js
+- Add name and nameWithTrigger to assets/locales/[locale]/sites.json
+- Add trigger in src/content/js/trigger/<softwareName>.js
+- Add triggers in src/content/js/content.js
+- Add to CHANGELOG.md
